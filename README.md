@@ -13,7 +13,7 @@ Builds and analyzes a knowledge network from StackOverflow for a single tag (e.g
 | `fetch_data.py` | 1. Data collection | Done | collects & cleans data from the Stack Exchange API |
 | `build_graph.py` | 2. Original network | Done | constructs and draws the original network |
 | `centrality.py` | 3. Centrality | Done | computes degree centrality & hub/authority scores |
-| `classification.py` | 4. Bloom's classification | Done | computes Bloom's level for each question |
+| `classify.py` | 4. Bloom's classification | Done | computes Bloom's level for each question |
 | `bloom_graphs.py` | 5. Bloom's graphs | Done (30 passing) | constructs and draws Bloom's graphs |
 | `tests/` | 6. Testing | Done | automated unit tests |
 | `data/` | | | `questions.csv`, `answers.csv`, `questions_bloom.csv` |
@@ -46,7 +46,7 @@ python3 build_graph.py --top 20
 python3 centrality.py
 
 # Question classification
-python3 classification.py
+python3 classify.py
 
 # Bloom graphs
 python3 bloom_graphs.py
@@ -57,7 +57,7 @@ python3 bloom_graphs.py
 | `fetch_data.py` | `data/questions.csv`, `data/answers.csv` |
 | `build_graph.py` | `output/original_graph.png`, `output/top_nodes.csv`, `output/top_edges.csv` |
 | `centrality.py` | `output/centrality.csv` |
-| `classify_questions.py` | `data/questions_bloom.csv` |
+| `classify.py` | `data/questions_bloom.csv` |
 | `bloom_graphs.py` | `output/bloom_graph.png`, `output/bloom_levels.png`, `output/bloom_edges.csv` |
 
 
